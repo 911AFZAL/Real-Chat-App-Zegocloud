@@ -12,8 +12,8 @@ function App() {
   const messageEndRef = useRef(null);
 
   const appId = 1072705387;
-  const tokenA = "04AAAAAGjXBpgADO9F0WwXM4Hy2gaSzQCvEHdv2AkolbtQanWEUekpxCoj6ew9bnUsfe8C8dqfjtpWrqNAl3CYSMVru6+asOZDvwuDWf5oCABKOIukbEZHzRl+PUSQDoT2dFUnAjBmnOBXXcIb9ecuRtJARUBKBEPYpmworrkElJNHZWRKu/tMYLLLV+ms0MG1UL7zU2zmjsBJh9Jr7D1YQ+ykSyGjsYVSLZWgMoX04wVsgwEucP28IoEEUY8xEiflEe7c99T6zgE=";
-  const tokenB = "04AAAAAGjXBsMADI/drXHVZuXNnBm7mwCvFW2OHW2hBh6mo/MNkcCJ2+KR1FbLk2ru0gQGedFmMbHPwJD15hAlQreYjKTUV8MyP47Be7Hd4PkjH5R9u9o9Yec+gB9VUVwoF97O/wPsF35CmLtUDi7dIB0LqRU/WPaI1/fAfoEMfpc6MLLHtmnbCxjsLIPjqJNqFnLRApZnpmqcpTKImrfc4otp9HntDOxKMPEhR+mxp2crW4ryFdguFeaKDGOCsL/3/Ljs43wAPgE=";
+  const tokenA = "04AAAAAGjevDMADIeLpGaLnPYRbRzM8QCv6mzMKOvuSFZkJ0uBG74dBGSSMY5OC3rc5RsiXJ4BLUTik4hupF0uTbY78h/9ITcjMQwbVdBD/3qFtTv88JiDfPpDeVulSue6mIZqtk9DRaSqoRhWHLeUBFuB1BLnO7kAMgJK7QuDzjh3w8/O/MSgFq3KMPt8LjJZWcCYWZ+sqdCLcx/kc7+Z5orpdiaRDDOKU5nAgNoj/y8Ity7eSlZwshLxM8TUS7SG/62o1jMBUwE=";
+  const tokenB = "04AAAAAGjevI8ADPn+c++eBql01PeBKwCvEY2ZHdXI+TZ4EkNhYbpGnavbIyGhg/199Q5gjWJLSVvmOCi7vq9jhqwLu/IQe0/LHIH3eVsec2JX1lU+zCsRCy5txWraeiMRXuUj08XMqWyW/JjxLkexLrRsAiTyJZvFZwJBmevSXdPDe6aJChFBKML4vQTmRFuZ1DNzO43VvIMGJIHmiRUyZVFTNadSKPdpohF46paQvHIMM8oj+0yUg34p1nRSe+LuhVY54Z0XwwE=";
 
   useEffect(() => {
     const instance = ZIM.create(appId);
